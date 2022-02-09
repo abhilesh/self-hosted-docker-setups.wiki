@@ -2,19 +2,19 @@
 - Log into the [Cloudflare Dashboard](https://dash.cloudflare.com/) and go to `User Profile` --> `API Tokens` ([Direct Link](https://dash.cloudflare.com/profile/api-tokens))
 - From the API Token home screen create `Create Token`.
 - Select `Custom Token` and enter the following in the respective fields
-	- Permissions
-  
-  	|               |               |               | 
-    | :-----------: | :-----------: | :-----------: |
-    | Zone          | Zone Settings |    Read       |
-    | Zone          | Zone          |    Read       |
-    | Zone          | DNS           |    Edit       |
+  - Permissions
+
+  |               |               |               | 
+  | :-----------: | :-----------: | :-----------: |
+  | Zone          | Zone Settings |    Read       |
+  | Zone          | Zone          |    Read       |
+  | Zone          | DNS           |    Edit       |
     
-	- Zone Resources
+  - Zone Resources
   
-  	|               |               |               | 
-    | :-----------: | :-----------: | :-----------: |
-    | Include       | All zones from an account |    `Select Account`  |
+  |               |               |               | 
+  | :-----------: | :-----------: | :-----------: |
+  | Include       | All zones from an account |    `Select Account`  |
     <br>
 - The filled out form should look like so - 
 	
